@@ -1,0 +1,39 @@
+name: riskops
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - jupyterlab
+  - numpy
+  - pandas
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  - imbalanced-learn
+  - shap
+  - matplotlib
+  - seaborn
+  - pyarrow
+  - fastparquet
+  - polars
+  - networkx
+  - statsmodels
+  - mlflow
+  - fastapi
+  - uvicorn
+  - pydantic
+  - httpx
+  - streamlit
+  - plotly
+  - orjson
+  - tqdm
+  - rich
+  - pre-commit
+  - black
+  - isort
+  - mypy
+  - pip:
+      - evidently  # drift & monitoring dashboards
+      - duckdb     # convenient local OLAP

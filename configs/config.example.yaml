@@ -1,0 +1,13 @@
+project_name: riskops_portfolio
+data_dirs:
+  raw: data/raw
+  curated: data/curated
+  rejects: data/rejects
+models:
+  registry_dir: models/registry
+  artifacts_dir: models/artifacts
+ingest:
+  timezone: UTC
+  enforce_schema: true
+monitoring:
+  psi_alert_threshold: 0.2

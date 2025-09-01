@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.envrc
+.DS_Store
+.vscode/
+
+# Data & models
+data/raw/
+data/curated/
+data/rejects/
+models/artifacts/
+
+# Streamlit secrets
+streamlit_apps/**/.streamlit/secrets.toml
